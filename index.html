@@ -21,11 +21,48 @@
     canvas {
       display: block;
     }
+
+    .mobile-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2rem;
+      color: #fff;
+      font-family: system-ui, -apple-system, sans-serif;
+      z-index: 10;
+    }
+    @media (orientation: portrait) {
+      .mobile-overlay {
+        display: flex;
+      }
+    }
+    .mobile-title {
+      margin: 0;
+      font-size: clamp(3rem, 18vw, 10rem);
+      font-weight: 900;
+      letter-spacing: -0.06em;
+      text-transform: uppercase;
+      line-height: 0.85;
+    }
+    .mobile-subtitle {
+      margin: 0;
+      font-size: clamp(0.9rem, 3.5vw, 1.6rem);
+      opacity: 0.75;
+      align-self: center;
+      text-align: center;
+    }
   </style>
 </head>
 <body>
 
   <div id="canvas-container"></div>
+  <div class="mobile-overlay">
+    <div class="mobile-title">MINI RP</div>
+    <div class="mobile-subtitle">@mini_rp2</div>
+  </div>
 
   <script type="importmap">
     {
