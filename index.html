@@ -17,42 +17,53 @@
       height: 100vh;
       display: block;
       background: transparent;
+      position: relative;
+      z-index: 1;
     }
     canvas {
       display: block;
     }
 
     .mobile-overlay {
-      position: absolute;
+      position: fixed;
       inset: 0;
       pointer-events: none;
       display: none;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 2rem;
       color: #fff;
       font-family: system-ui, -apple-system, sans-serif;
-      z-index: 10;
+      z-index: -1;
     }
     @media (orientation: portrait) {
       .mobile-overlay {
-        display: flex;
+        display: block;
       }
     }
     .mobile-title {
+      position: absolute;
+      top: 8%;
+      left: 50%;
+      transform: translateX(-50%) scaleY(1.25);
+      transform-origin: top center;
       margin: 0;
-      font-size: clamp(3rem, 18vw, 10rem);
+      font-size: clamp(2rem, 22vw, 9rem);
       font-weight: 900;
-      letter-spacing: -0.06em;
+      font-stretch: condensed;
+      letter-spacing: -0.1em;
       text-transform: uppercase;
-      line-height: 0.85;
+      text-align: center;
+      line-height: 0.8;
+      white-space: nowrap;
     }
     .mobile-subtitle {
+      position: absolute;
+      bottom: 8%;
+      left: 50%;
+      transform: translateX(-50%);
       margin: 0;
-      font-size: clamp(0.9rem, 3.5vw, 1.6rem);
-      opacity: 0.75;
-      align-self: center;
+      font-size: clamp(0.8rem, 3vw, 1.4rem);
+      opacity: 0.7;
       text-align: center;
+      white-space: nowrap;
     }
   </style>
 </head>
@@ -140,10 +151,10 @@
     // Планеты на заднем фоне
     const planets = [];
     const planetData = [
-      { color: 0x88ccff, size: 0.4, dist: 5, speed: 0.001 },
-      { color: 0xff8888, size: 0.3, dist: 7, speed: 0.0008 },
-      { color: 0xccffaa, size: 0.5, dist: 9, speed: 0.0006 },
-      { color: 0xffcc88, size: 0.35, dist: 11, speed: 0.0005 },
+      { color: 0x88ccff, size: 0.4, dist: 7.5, speed: 0.001 },
+      { color: 0xff8888, size: 0.3, dist: 10.5, speed: 0.0008 },
+      { color: 0xccffaa, size: 0.5, dist: 13.5, speed: 0.0006 },
+      { color: 0xffcc88, size: 0.35, dist: 16.5, speed: 0.0005 },
     ];
     planetData.forEach((data, i) => {
       const geo = new THREE.SphereGeometry(data.size, 32, 32);
