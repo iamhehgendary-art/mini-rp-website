@@ -1,3 +1,6 @@
+Содержимое `index.html`:
+
+```html
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -9,47 +12,19 @@
     html, body {
       width: 100%;
       height: 100%;
-      background: #2b2b2b; /* темно-серый фон */
+      background: #2b2b2b;
       overflow: hidden;
-      font-family: system-ui, -apple-system, sans-serif;
-      color: #ccc;
     }
     #canvas-container {
       width: 100vw;
       height: 100vh;
       display: block;
     }
-    .hint {
-      position: absolute;
-      top: 1.2rem;
-      left: 1.2rem;
-      pointer-events: none;
-      opacity: 0.6;
-      font-size: 0.95rem;
-      line-height: 1.4;
-      text-shadow: 0 1px 2px rgba(0,0,0,0.7);
-    }
-    .hint b { color: #e0e0e0; }
-    #status {
-      position: absolute;
-      bottom: 1.2rem;
-      left: 1.2rem;
-      pointer-events: none;
-      opacity: 0.7;
-      font-size: 0.85rem;
-      color: #4ade80;
-    }
-    #status.err { color: #f87171; }
   </style>
 </head>
 <body>
 
   <div id="canvas-container"></div>
-  <div class="hint">
-    Крути globe мышкой<br>
-    <b>map.png</b> должен лежать рядом с этим файлом
-  </div>
-  <div id="status">Загрузка карты…</div>
 
   <script type="importmap">
     {
@@ -90,28 +65,20 @@
     const geometry = new THREE.SphereGeometry(1, 64, 64);
     const textureLoader = new THREE.TextureLoader();
 
-    const statusEl = document.getElementById('status');
-
     const mapTexture = textureLoader.load(
       'map.png',
       (tex) => {
         tex.colorSpace = THREE.SRGBColorSpace;
-        statusEl.textContent = 'map.png загружена';
-        statusEl.classList.remove('err');
       },
       undefined,
       (err) => {
         console.error('Не удалось загрузить map.png', err);
-        statusEl.textContent = 'Ошибка: map.png не найдена (открой через локальный сервер, а не file://)';
-        statusEl.classList.add('err');
-        // fallback-цвет, чтобы сфера не была черной
-        material.color.setHex(0x555555);
       }
     );
 
     const material = new THREE.MeshStandardMaterial({
       map: mapTexture,
-      color: 0xffffff,           // белый базовый цвет, чтобы не затемнять текстуру
+      color: 0xffffff,
       roughness: 0.5,
       metalness: 0.1,
     });
@@ -130,7 +97,7 @@
     const outline = new THREE.Mesh(outlineGeo, outlineMat);
     scene.add(outline);
 
-    // Освещение: рассеянный свет + направленный, чтобы не оставалось черных сторон
+    // Освещение
     const hemi = new THREE.HemisphereLight(0xffffff, 0x444444, 0.7);
     scene.add(hemi);
 
@@ -158,3 +125,4 @@
 
 </body>
 </html>
+```
