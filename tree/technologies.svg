@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1860" height="960" viewBox="0 0 1860 960" font-family="Cascadia Code,Cascadia Mono,Consolas,monospace" xmlns:c2pa="http://c2pa.org/manifest">
+<style>.bg{fill:#555;stroke:#fff;stroke-width:2.6}.ic{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.start .bg{fill:#fff}.start .ic{stroke:#555}</style><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10Z" fill="#fff"/></marker></defs>
+<rect width="100%" height="100%" fill="#555"/>
+<text x="40" y="60" font-size="30" fill="#fff" letter-spacing="2">ДРЕВО ТЕХНОЛОГИЙ</text>
+<g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" marker-end="url(#a)">
+<path d="M132,540C199.5,540 199.5,340 267,340"/>
+<path d="M132,540C199.5,540 199.5,440 267,440"/>
+<path d="M132,540C199.5,540 199.5,540 267,540"/>
+<path d="M132,540C199.5,540 199.5,640 267,640"/>
+<path d="M132,540C199.5,540 199.5,740 267,740"/>
+<path d="M132,540C199.5,540 199.5,140 267,140"/>
+<path d="M132,540C199.5,540 199.5,840 267,840"/>
+<path d="M335,340C405,340 405,240 339,240"/>
+<path d="M337,340C404.5,340 404.5,340 472,340"/>
+<path d="M337,340C404.5,340 404.5,840 472,840"/>
+<path d="M337,240C404.5,240 404.5,240 472,240"/>
+<path d="M337,540C404.5,540 404.5,240 472,240"/>
+<path d="M542,240C609.5,240 609.5,240 677,240"/>
+<path d="M337,140C404.5,140 404.5,140 472,140"/>
+<path d="M337,140C507.0,140 507.0,140 677,140"/>
+<path d="M542,140C609.5,140 609.5,140 677,140"/>
+<path d="M337,440C404.5,440 404.5,440 472,440"/>
+<path d="M337,440C404.5,440 404.5,340 472,340"/>
+<path d="M337,440C507.0,440 507.0,540 677,540"/>
+<path d="M542,440C609.5,440 609.5,240 677,240"/>
+<path d="M540,440C610,440 610,140 544,140"/>
+<path d="M542,340C609.5,340 609.5,340 677,340"/>
+<path d="M745,240C815,240 815,340 749,340"/>
+<path d="M747,240C814.5,240 814.5,140 882,140"/>
+<path d="M747,140C814.5,140 814.5,140 882,140"/>
+<path d="M747,340C917.0,340 917.0,440 1087,440"/>
+<path d="M950,140C1020,140 1020,240 954,240"/>
+<path d="M952,140C1019.5,140 1019.5,240 1087,240"/>
+<path d="M952,140C1019.5,140 1019.5,140 1087,140"/>
+<path d="M952,240C1019.5,240 1019.5,140 1087,140"/>
+<path d="M337,740C404.5,740 404.5,740 472,740"/>
+<path d="M542,740C609.5,740 609.5,740 677,740"/>
+<path d="M337,840C404.5,840 404.5,840 472,840"/>
+<path d="M542,840C917.0,840 917.0,540 1292,540"/>
+<path d="M747,740C814.5,740 814.5,640 882,640"/>
+<path d="M747,540C814.5,540 814.5,640 882,640"/>
+<path d="M747,540C814.5,540 814.5,440 882,440"/>
+<path d="M747,540C814.5,540 814.5,540 882,540"/>
+<path d="M747,540C917.0,540 917.0,440 1087,440"/>
+<path d="M952,540C1019.5,540 1019.5,740 1087,740"/>
+<path d="M1155,440C1225,440 1225,540 1159,540"/>
+<path d="M1157,440C1224.5,440 1224.5,540 1292,540"/>
+<path d="M1157,540C1224.5,540 1224.5,540 1292,540"/>
+<path d="M1360,540C1430,540 1430,340 1364,340"/>
+<path d="M1362,540C1532.0,540 1532.0,240 1702,240"/>
+<path d="M1362,540C1429.5,540 1429.5,340 1497,340"/>
+<path d="M1157,240C1327.0,240 1327.0,340 1497,340"/>
+<path d="M1567,340C1634.5,340 1634.5,240 1702,240"/>
+<path d="M1770,240C1840,240 1840,140 1774,140"/>
+<path d="M1157,740C1224.5,740 1224.5,740 1292,740"/>
+<path d="M1157,740C1327.0,740 1327.0,640 1497,640"/>
+<path d="M1362,340C1429.5,340 1429.5,640 1497,640"/>
+<path d="M1362,740C1429.5,740 1429.5,740 1497,740"/>
+<path d="M1567,740C1634.5,740 1634.5,740 1702,740"/>
+<path d="M1567,640C1634.5,640 1634.5,740 1702,740"/>
+</g><g font-size="13" text-anchor="middle" fill="#fff">
+<g class="node start" id="n-stone" transform="translate(100,540)"><circle class="bg" r="30"/><g class="ic"><path d="M-8,10 L-10,-2 L0,-12 L10,-4 L6,10Z M0,-12 L-2,10"/></g>
+<text y="50">Каменные</text>
+<text y="67">инструменты</text>
+</g>
+<g class="node" id="n-write" transform="translate(305,140)"><circle class="bg" r="30"/><g class="ic"><path d="M-9,10L0,-11L9,10M-5,3H5"/></g>
+<text y="50">Письменность</text>
+</g>
+<g class="node" id="n-fish" transform="translate(305,240)"><circle class="bg" r="30"/><g class="ic"><path d="M-12,0Q0,-10 8,0Q0,10 -12,0ZM8,0L13,-6V6Z"/></g>
+<text y="50">Рыболовство</text>
+</g>
+<g class="node" id="n-wood" transform="translate(305,340)"><circle class="bg" r="30"/><g class="ic"><path d="M-12,-6H10V6H-12Z"/><ellipse cx="10" cy="0" rx="3" ry="6"/><path d="M-8,-2H4"/></g>
+<text y="50">Деревянные</text>
+</g>
+<g class="node" id="n-fire" transform="translate(305,440)"><circle class="bg" r="30"/><g class="ic"><path d="M0,-13C8,-4 10,2 6,9C3,13 -3,13 -6,9C-10,2 -4,-2 0,-13Z"/></g>
+<text y="50">Первый огонь</text>
+</g>
+<g class="node" id="n-fiber" transform="translate(305,540)"><circle class="bg" r="30"/><g class="ic"><path d="M-10,-10L10,10M10,-10L-10,10M-10,0H10M0,-10V10"/></g>
+<text y="50">Волокна, сети</text>
+</g>
+<g class="node" id="n-bone" transform="translate(305,640)"><circle class="bg" r="30"/><g class="ic"><path d="M-9,9L9,-9"/><circle cx="-10" cy="9" r="3"/><circle cx="10" cy="-9" r="3"/></g>
+<text y="50">Из костей</text>
+</g>
+<g class="node" id="n-mine" transform="translate(305,740)"><circle class="bg" r="30"/><g class="ic"><path d="M-11,-3Q0,-15 11,-3M0,-9V12"/></g>
+<text y="50">Шахты</text>
+</g>
+<g class="node" id="n-wheel" transform="translate(305,840)"><circle class="bg" r="30"/><g class="ic"><circle r="11"/><circle r="2"/><path d="M0,-11V11M-11,0H11"/></g>
+<text y="50">Колесо</text>
+</g>
+<g class="node" id="n-tabl" transform="translate(510,140)"><circle class="bg" r="30"/><g class="ic"><path d="M-9,-11H9V11H-9ZM-5,-5H5M-5,0H5M-5,5H2"/></g>
+<text y="50">Керамические</text>
+<text y="67">таблички</text>
+</g>
+<g class="node" id="n-net" transform="translate(510,240)"><circle class="bg" r="30"/><g class="ic"><path d="M-11,-11H11V11H-11ZM-4,-11V11M4,-11V11M-11,-4H11M-11,4H11"/></g>
+<text y="50">Ловля рыбы</text>
+<text y="67">на сетях</text>
+</g>
+<g class="node" id="n-house" transform="translate(510,340)"><circle class="bg" r="30"/><g class="ic"><path d="M-11,2L0,-10L11,2M-8,0V11H8V0M-2,11V4H2V11"/></g>
+<text y="50">Полноценные</text>
+<text y="67">дома</text>
+</g>
+<g class="node" id="n-clay" transform="translate(510,440)"><circle class="bg" r="30"/><g class="ic"><path d="M-6,-11H6M-6,-11Q-12,0 -6,10H6Q12,0 6,-11"/></g>
+<text y="50">Керамика</text>
+<text y="67">(сосуды для еды)</text>
+</g>
+<g class="node" id="n-copper" transform="translate(510,740)"><circle class="bg" r="30"/><g class="ic"><path d="M-11,6 L-6,-6 H11 L6,6Z "/></g>
+<text y="50">Медь</text>
+</g>
+<g class="node" id="n-cart" transform="translate(510,840)"><circle class="bg" r="30"/><g class="ic"><path d="M-10,-6H8V3H-10Z"/><circle cx="-6" cy="7" r="3"/><circle cx="5" cy="7" r="3"/></g>
+<text y="50">Повозки</text>
+</g>
+<g class="node" id="n-papy" transform="translate(715,140)"><circle class="bg" r="30"/><g class="ic"><path d="M-8,-10H8V8Q8,11 5,11H-8Q-5,11 -5,8V-7Q-5,-10 -8,-10ZM-1,-4H4M-1,1H4"/></g>
+<text y="50">Папирус</text>
+<text y="67">и чернила</text>
+</g>
+<g class="node" id="n-food" transform="translate(715,240)"><circle class="bg" r="30"/><g class="ic"><path d="M0,12V-10M0,-4L-6,-9M0,-4L6,-9M0,2L-6,-3M0,2L6,-3"/></g>
+<text y="50">Изобилие еды</text>
+</g>
+<g class="node" id="n-barn" transform="translate(715,340)"><circle class="bg" r="30"/><g class="ic"><path d="M-11,-1L0,-11L11,-1V11H-11ZM-6,4H6M-6,8H6"/></g>
+<text y="50">Амбары</text>
+</g>
+<g class="node" id="n-smith" transform="translate(715,540)"><circle class="bg" r="30"/><g class="ic"><path d="M-12,-8H12Q8,0 4,0V6H8V10H-8V6H-4V0Q-8,-2 -12,-8Z"/></g>
+<text y="50">Кузнечное</text>
+<text y="67">мастерство</text>
+</g>
+<g class="node" id="n-bronze" transform="translate(715,740)"><circle class="bg" r="30"/><g class="ic"><path d="M-11,6 L-6,-6 H11 L6,6Z M-3,0H8"/></g>
+<text y="50">Бронза</text>
+</g>
+<g class="node" id="n-sci" transform="translate(920,140)"><circle class="bg" r="30"/><g class="ic"><path d="M-11,9L-3,-1L3,4L11,-8M5,-8H11V-2"/></g>
+<text y="50">Развитие</text>
+<text y="67">науки</text>
+</g>
+<g class="node" id="n-school" transform="translate(920,240)"><circle class="bg" r="30"/><g class="ic"><path d="M-12,-3L0,-9L12,-3L0,3ZM-7,0V6Q0,10 7,6V0"/></g>
+<text y="50">Школы</text>
+</g>
+<g class="node" id="n-glass" transform="translate(920,440)"><circle class="bg" r="30"/><g class="ic"><path d="M0,-11L10,-2L0,11L-10,-2ZM-10,-2H10"/></g>
+<text y="50">Стекло</text>
+</g>
+<g class="node" id="n-alloy" transform="translate(920,540)"><circle class="bg" r="30"/><g class="ic"><path d="M-3,-11H3M-2,-11V-2L-9,10H9L2,-2V-11"/></g>
+<text y="50">Сплавы</text>
+</g>
+<g class="node" id="n-iron" transform="translate(920,640)"><circle class="bg" r="30"/><g class="ic"><path d="M-11,6 L-6,-6 H11 L6,6Z M-1,-6L-6,6M5,-6L0,6"/></g>
+<text y="50">Железо</text>
+</g>
+<g class="node" id="n-med" transform="translate(1125,140)"><circle class="bg" r="30"/><g class="ic"><path d="M-3,-11H3V-3H11V3H3V11H-3V3H-11V-3H-3Z"/></g>
+<text y="50">Медицина</text>
+</g>
+<g class="node" id="n-units" transform="translate(1125,240)"><circle class="bg" r="30"/><g class="ic"><path d="M-12,-4H12V4H-12ZM-8,-4V0M-4,-4V1M0,-4V0M4,-4V1M8,-4V0"/></g>
+<text y="50">Единицы</text>
+<text y="67">измерения</text>
+</g>
+<g class="node" id="n-money" transform="translate(1125,440)"><circle class="bg" r="30"/><g class="ic"><circle r="11"/><text y="5" font-size="14" text-anchor="middle" fill="#fff" stroke="none">$</text></g>
+<text y="50">Первые</text>
+<text y="67">деньги</text>
+</g>
+<g class="node" id="n-coin" transform="translate(1125,540)"><circle class="bg" r="30"/><g class="ic"><circle r="11"/><circle r="6"/></g>
+<text y="50">Чеканка</text>
+<text y="67">монет</text>
+</g>
+<g class="node" id="n-forge" transform="translate(1125,740)"><circle class="bg" r="30"/><g class="ic"><path d="M-10,-9H4V-1H-10ZM-3,-1V11"/></g>
+<text y="50">Ковка, сплавка</text>
+</g>
+<g class="node" id="n-law" transform="translate(1330,340)"><circle class="bg" r="30"/><g class="ic"><path d="M0,-11V11M-10,-7H10M-10,-7L-13,2H-7ZM10,-7L7,2H13ZM-5,11H5"/></g>
+<text y="50">Свод законов</text>
+</g>
+<g class="node" id="n-state" transform="translate(1330,540)"><circle class="bg" r="30"/><g class="ic"><path d="M-8,12V-11M-8,-11H9L5,-5L9,1H-8"/></g>
+<text y="50">Первые</text>
+<text y="67">государства</text>
+</g>
+<g class="node" id="n-powder" transform="translate(1330,740)"><circle class="bg" r="30"/><g class="ic"><path d="M0,-12L3,-4L11,-6L6,0L11,6L3,4L0,12L-3,4L-11,6L-6,0L-11,-6L-3,-4Z"/></g>
+<text y="50">Добыча</text>
+<text y="67">пороха</text>
+</g>
+<g class="node" id="n-ships" transform="translate(1535,340)"><circle class="bg" r="30"/><g class="ic"><path d="M-11,2H11L7,10H-7ZM0,2V-11M0,-10L8,0H0"/></g>
+<text y="50">Кораблестроение</text>
+</g>
+<g class="node" id="n-colony" transform="translate(1535,640)"><circle class="bg" r="30"/><g class="ic"><path d="M0,12C-10,0 -10,-12 0,-12C10,-12 10,0 0,12Z"/><circle cy="-3" r="3"/></g>
+<text y="50">Колонии</text>
+</g>
+<g class="node" id="n-gun" transform="translate(1535,740)"><circle class="bg" r="30"/><g class="ic"><path d="M-12,-4H10V1H-3L-5,8H-10L-8,1H-12Z"/></g>
+<text y="50">Ружья</text>
+</g>
+<g class="node" id="n-inter" transform="translate(1740,140)"><circle class="bg" r="30"/><g class="ic"><circle r="11"/><path d="M-11,0H11M0,-11Q-8,0 0,11Q8,0 0,-11"/></g>
+<text y="50">Межматериковые</text>
+<text y="67">(долго)</text>
+</g>
+<g class="node" id="n-sea" transform="translate(1740,240)"><circle class="bg" r="30"/><g class="ic"><circle r="11"/><path d="M0,-8L3,0L0,8L-3,0Z"/></g>
+<text y="50">Морские</text>
+<text y="67">путешествия</text>
+</g>
+<g class="node" id="n-ind" transform="translate(1740,740)"><circle class="bg" r="30"/><g class="ic"><path d="M-12,11V0L-4,5V0L4,5V-10H9V11Z"/></g>
+<text y="50">Промышленная</text>
+<text y="67">революция</text>
+</g>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjZWQ3MWYyNy0zZWRjLTQzNjItYTY0Ny05YTZkYjYwOTFkNGEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaA9NGW9cSd9rGs2zhH5LmBYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyYzZjNWU4Yi00NjZjLTQzNzYtOTJjNi0wOWRlNjZmYTc0NzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoi43+HU7d8ugUinkcT2S6ygAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggMM0zAykuHJ04zV6tKHk2HPQCKijdU6I4pttvhnycuW6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAKry93a4Uw2JWjNcS56vVkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBnfSfr0hRO/bwcG9Q/eoXCxNC6GhSvquRNLuTLX0EvwZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS+wZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmNlZDcxZjI3LTNlZGMtNDM2Mi1hNjQ3LTlhNmRiNjA5MWQ0YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNhNDUzZjc3LWM0NDUtNGRkNi1iZjU3LTc1NjU2YTlhZWI3YnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAwzTMDKS4cnTjNXq0oeTYc9AIqKN1Tojim22+GfJy5bqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggrF7Kt5TP4uYUjEZjWznuzNsc0olqxZ1lvvhND/WpjWWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1HPSCPmbXvu94JQ9VnnFiihBDs01kqEU/n/hkQdF1iR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHFnl6dazN15njFaMcw8mxlwGpfp01Hp5CxmKnErCm11QoPHwSNQjd65/7pP/sTuoj+yQhUa8BCFI4p2sIOao60=</c2pa:manifest></metadata></svg>

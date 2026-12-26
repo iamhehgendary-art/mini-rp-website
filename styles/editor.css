@@ -1,0 +1,8 @@
+#app{display:flex;flex-direction:column;height:100%}
+#bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 16px;border-bottom:2px solid #fff3}
+#bar .sp{flex:1}
+#cnt{opacity:.85}
+#view{flex:1;overflow:auto;padding:10px}
+#view svg{width:100%;min-width:900px;height:auto;display:block}
+.node{cursor:pointer}
+.node.start{cursor:default}

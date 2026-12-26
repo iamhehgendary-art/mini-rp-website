@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Древо</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/styles/base.css?v=3">
+<link rel="stylesheet" href="/styles/menu.css?v=3">
+<link rel="stylesheet" href="/styles/editor.css?v=3">
+</head><body>
+<div id="start" hidden>
+ <a class="back" id="home" href="/" aria-label="На главную"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4L7 12l8 8"/></svg></a>
+ <a class="b" href="/tree?technologies">ТЕХНОЛОГИИ</a>
+ <a class="b" href="/tree?lifestyle">ОБРАЗ ЖИЗНИ</a>
+ <label class="b">ОТКРЫТЬ .JSON<input type="file" id="open" accept=".json,application/json"></label>
+</div>
+<div id="app" hidden>
+ <div id="bar">
+  <a class="back" href="/tree" aria-label="Назад в меню"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4L7 12l8 8"/></svg></a>
+  <span id="cnt"></span><span class="sp"></span>
+  <button class="b" id="clr">Сбросить</button>
+  <button class="b" id="ej">Скачать JSON</button>
+  <button class="b" id="es">Скачать SVG</button>
+  <button class="b" id="ep">Скачать PNG</button>
+ </div>
+ <div id="view"></div>
+</div>
+<div id="msg" hidden></div>
+<script src="/scripts/tree.js"></script>
+</body></html>

@@ -1,0 +1,12 @@
+@font-face{font-family:"Cascadia Code";src:url("/font/cascadia-code/r.ttf") format("truetype")}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#555;color:#fff;font-family:"Cascadia Code","Cascadia Mono",Consolas,monospace}
+[hidden]{display:none!important}
+.b{background:transparent;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 22px;font:inherit;font-size:15px;cursor:pointer;display:inline-block;text-decoration:none;text-align:center}
+.b:hover,.b:focus-visible,.b:focus-within{background:#fff;color:#555}
+input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+#msg{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#fff;color:#555;padding:8px 18px;border-radius:999px}
+.back{display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:#fff;border-radius:50%}
+.back svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.back:hover,.back:focus-visible{background:#fff3}
+#bar .back{margin-left:-12px}
